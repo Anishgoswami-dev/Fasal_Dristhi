@@ -242,14 +242,21 @@ Open your browser at `http://localhost:5173`.
 
 ## 👥 Smart India Hackathon (SIH 2026) Team
 - **Project Name:** Fasal Dristhi (फसल दृष्टि)
-- **Repository:** [https://github.com/Anishgoswami-dev/Fasal_Dristhi](https://github.com/Anishgoswami-dev/Fasal_Dristhi)
+- **Repository:** [Fasal_Dristhi](https://github.com/Anishgoswami-dev/Fasal_Dristhi)
 
-- **Developer & SIH Team Member:** Anish Goswami ([@Anishgoswami-dev](https://github.com/Anishgoswami-dev))
-- **Email:** `anishgoswami20006@gmail.com`
+### Contributors
 
-- **Developer & SIH Team Member:** Kamal Singh ([@Mr-Kamal-Singh](https://github.com/Mr-Kamal-Singh))
-- - **Email:** `kamalsinghviiia@gmail.com`
-- **Contribution:** Project conceptualisation, Explainable AI (XAI), technical innovation, and project presentation.
+1. **Anish Goswami**
+   - **Role:** Developer & SIH Team Member
+   - **GitHub:** [@Anishgoswami-dev](https://github.com/Anishgoswami-dev)
+   - **Email:** `anishgoswami20006@gmail.com`
+   - **Contribution:** Project execution, development, implementation, and overall project delivery.
+
+2. **Kamal Singh**
+   - **Role:** Developer & SIH Team Member
+   - **GitHub:** [@Mr-Kamal-Singh](https://github.com/Mr-Kamal-Singh)
+   - **Email:** `kamalsingh.developer1@gmail.com`
+   - **Contribution:** Project conceptualisation, Explainable AI (XAI), technical innovation, and project presentation.
 
 ---
 
