@@ -1,4 +1,4 @@
-# 🌱 Fasal Dristhi (फसल दृष्टि)
+# 🌱 Fasal Dristhi  (फसल दृष्टि)
 ### *Next-Gen AI Crop Health Diagnosis, Lesion Localization & Precision Advisory System*
 **Smart India Hackathon (SIH 2026) Project**
 
